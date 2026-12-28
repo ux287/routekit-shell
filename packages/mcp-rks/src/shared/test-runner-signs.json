@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "runners": [
+    {
+      "name": "vitest",
+      "supported": true,
+      "packages": ["vitest"],
+      "packageJsonKeys": [],
+      "scriptWords": ["vitest"],
+      "configFiles": ["vitest.config.ts", "vitest.config.js", "vitest.config.mjs", "vitest.config.cjs", "vitest.config.mts", "vitest.config.cts", "vitest.workspace.ts", "vitest.workspace.js"],
+      "markerFiles": [],
+      "pythonSections": [],
+      "pythonPackages": []
+    },
+    {
+      "name": "pytest",
+      "supported": true,
+      "packages": [],
+      "packageJsonKeys": [],
+      "scriptWords": ["pytest"],
+      "configFiles": ["pytest.ini"],
+      "markerFiles": ["conftest.py"],
+      "pythonSections": [
+        { "file": "pyproject.toml", "header": "[tool.pytest.ini_options]" },
+        { "file": "setup.cfg", "header": "[tool:pytest]" },
+        { "file": "tox.ini", "header": "[pytest]" }
+      ],
+      "pythonPackages": ["pytest"]
+    },
+    {
+      "name": "jest",
+      "supported": true,
+      "packages": ["jest"],
+      "packageJsonKeys": ["jest"],
+      "scriptWords": ["jest"],
+      "configFiles": ["jest.config.js", "jest.config.ts", "jest.config.mjs", "jest.config.cjs", "jest.config.json"],
+      "markerFiles": [],
+      "pythonSections": [],
+      "pythonPackages": []
+    },
+    {
+      "name": "node:test",
+      "supported": false,
+      "packages": [],
+      "packageJsonKeys": [],
+      "scriptWords": [],
+      "scriptCommandFlags": [
+        {
+          "commands": ["node", "tsx"],
+          "flag": "--test",
+          "valueOptions": ["--import", "--require", "-r", "--loader", "--experimental-loader", "--conditions", "-C", "--env-file", "--input-type", "--test-reporter", "--test-reporter-destination", "--test-name-pattern", "--test-skip-pattern", "--test-concurrency", "--test-shard", "--test-timeout", "--watch-path", "--tsconfig"]
+        }
+      ],
+      "configFiles": [],
+      "markerFiles": [],
+      "pythonSections": [],
+      "pythonPackages": []
+    },
+    {
+      "name": "playwright",
+      "supported": false,
+      "packages": ["@playwright/test"],
+      "packageJsonKeys": [],
+      "scriptWords": ["playwright test"],
+      "configFiles": ["playwright.config.ts", "playwright.config.js", "playwright.config.mjs", "playwright.config.cjs"],
+      "markerFiles": [],
+      "pythonSections": [],
+      "pythonPackages": []
+    },
+    {
+      "name": "mocha",
+      "supported": false,
+      "packages": ["mocha"],
+      "packageJsonKeys": ["mocha"],
+      "scriptWords": ["mocha"],
+      "configFiles": [".mocharc.js", ".mocharc.cjs", ".mocharc.json", ".mocharc.jsonc", ".mocharc.yml", ".mocharc.yaml"],
+      "markerFiles": [],
+      "pythonSections": [],
+      "pythonPackages": []
+    }
+  ]
+}
