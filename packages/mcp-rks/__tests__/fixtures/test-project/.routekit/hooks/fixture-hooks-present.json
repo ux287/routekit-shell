@@ -1,0 +1,4 @@
+{
+  "purpose": "Marks the contract fixture as carrying .routekit/hooks/, so a server spawned on it (or on a createTempFixture copy) passes the boot hooks check in packages/mcp-rks/src/server/hooks-health.mjs.",
+  "story": "backlog.fix.test-suite-takes-real-governor-tokens"
+}
